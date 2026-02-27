@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .ticket-cutout {
+    position: relative;
+  }
+
+  .ticket-cutout::before,
+  .ticket-cutout::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 20px;
+    height: 20px;
+    background-color: #214028;
+    border-radius: 50%;
+    transform: translateY(-50%);
+  }
+
+  .ticket-cutout::before {
+    left: -10px;
+  }
+
+  .ticket-cutout::after {
+    right: -10px;
+  }
+}
